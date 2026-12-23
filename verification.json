@@ -1,0 +1,21 @@
+{
+  "slug": "bash-scripting",
+  "lessons": 18,
+  "modules": 6,
+  "nodeTests": 8,
+  "executionChecks": 54,
+  "sourceHash": "aa24abc4ee184c119aecfe48676ac07efa037f1cf9e180dcdf7b4e52ab2bec1d",
+  "fileHashes": {
+    "app.js": "c770b95690e243eb40a474aaa251a091297726a4d5ab1c6e249fd852d441f0dc",
+    "concepts.js": "aee42d6a7b026fa81afc244098fd567062d603e98c3946411dc76b62928719af",
+    "course.js": "6e8742b53cc2499d6c2eb425d24ba96979469b4b3f4cb236e2d96e4d7977a0d9",
+    "curriculum.js": "aa24abc4ee184c119aecfe48676ac07efa037f1cf9e180dcdf7b4e52ab2bec1d",
+    "index.html": "74f1b9dab3947a4f3c1d67e181d398e96ca7d2bc7bdba4a86bb7e75f76bae45b",
+    "learning-notes.js": "00eca98d01c1537a8068a5066de51435368c535c5f468567900ca26604cf4615",
+    "progress.js": "a3f350951ce73f2e0675654fb5562cee84be7bf38635f8633d46b43530c37721",
+    "scenario.js": "b1d853edbfae0dffdbf0b3a00860ad075768c87cd6da0bae78a9d40e0a6c7740",
+    "styles.css": "72ed7e6a05e433e9bf8ecd75c5dc3619a0c8fc9abd16e81d24485024a6366520"
+  },
+  "status": "passed",
+  "runtime": "browser scenario validator (external labs unexecuted)"
+}
